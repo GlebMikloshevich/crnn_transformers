@@ -109,6 +109,9 @@ $ easyocr -l ch_sim en -f chinese.jpg --detail=1 --gpu=True
 
 For recognition model, [Read here](https://github.com/JaidedAI/EasyOCR/blob/master/custom_model.md).
 
+To export a recognition checkpoint as a Transformers `save_pretrained`
+directory, see [Transformers-compatible CRNN](transformers_crnn.md).
+
 For detection model (CRAFT), [Read here](https://github.com/JaidedAI/EasyOCR/blob/master/trainer/craft/README.md).
 
 ## Implementation Roadmap
